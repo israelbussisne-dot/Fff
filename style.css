@@ -1,0 +1,95 @@
+body{
+    
+    margin: 0;
+    background-color: purple;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: white;
+    font-family: monospace;
+}
+
+img{
+    
+    border-width: 5px;
+    border-color: red;
+    border-style: solid;
+    border-radius: 50%;
+    
+    
+}
+
+header, section{
+    margin: 10px;
+}
+
+nav{
+
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgba(255, 0, 0, 0.4);
+    box-shadow: 0px 10px 2px -2px black;
+}
+
+li{
+    list-style: none;
+}
+
+
+a{
+    color: white;
+    font-size: 20px;
+}
+
+
+
+p{
+
+    font-style: italic;
+    font-size: 25px;
+}
+
+video{
+
+    border-radius: 50px;
+    border-width: 5px;
+    border-color: red;
+    border-style: solid;
+}
+
+a:hover{
+
+    color: black;
+    
+}
+
+table, tr,td, th{
+    
+    padding: 30px;
+    background-color: white;
+    border: 3px solid black;
+    
+}
+
+table{
+    margin: 0;
+    padding: 10px;
+    width: 50px;
+}
+}
+footer{
+
+    background-color: red;
+    
+    #parrafo{
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 15px;
+    }
+    
+    
+}
